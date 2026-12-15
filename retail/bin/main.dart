@@ -3,7 +3,7 @@ import 'package:retail_manager/src/internal.dart';
 import 'package:retail_manager/src/constants.dart';
 
 void main() {
-  // Initialize retail data collections
+  // Initialize retail data collections.
   List<Product> products = [
     Product(
       id: AppConstants.defaultProduct1Id,
